@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "ContextGuard",
+  "version": "0.1.0",
+  "description": "Unofficial, local-first context awareness extension for ChatGPT (Foundation build).",
+  "permissions": [],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://chatgpt.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
